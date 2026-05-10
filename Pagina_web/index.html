@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!-- DOCTYPE le dice al navegador que este es un documento HTML5 -->
+
+<html lang="es">
+<!-- La etiqueta <html> envuelve todo el contenido de la página -->
+<!-- lang="es" indica que el idioma de la página es español -->
+
+<head>
+    <!-- <head> contiene información sobre la página, no se muestra en pantalla -->
+
+    <meta charset="UTF-8">
+    <!-- charset="UTF-8" permite usar tildes, ñ y caracteres especiales del español -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- viewport hace que la página se vea bien en celulares y tablets (responsiva) -->
+
+    <title>El Reciclaje – Aprende a Cuidar el Planeta</title>
+    <!-- <title> es el texto que aparece en la pestaña del navegador -->
+
+    <link rel="stylesheet" href="Estilo.css">
+    <!-- Conecta este HTML con el archivo styles.css -->
+    <!-- Sin esta línea la página no tendría ningún diseño -->
+
+</head>
+
+<body>
+    <!-- <body> contiene todo lo que el usuario ve en la página -->
+
+    <!-- div con clase "contenedor" para que Flexbox organice el contenido -->
+    <div class="contenedor">
+
+    <!-- ==================== ENCABEZADO PRINCIPAL ==================== -->
+
+    <h1>♻️ El Reciclaje: Cuidemos Nuestro Planeta</h1>
+    <!-- <h1> es el título más importante de la página, solo debe haber uno -->
+
+    <!-- ==================== INTRODUCCIÓN ==================== -->
+
+    <p>
+        El reciclaje es el proceso mediante el cual los materiales de desecho
+        se transforman en nuevos productos, reduciendo el consumo de recursos
+        naturales y disminuyendo la cantidad de basura que llega a los rellenos
+        sanitarios. Es una de las acciones más importantes que podemos hacer
+        para proteger el medio ambiente.
+    </p>
+    <!-- <p> define un párrafo de texto -->
+
+    <p>
+        Reciclar no solo ayuda al planeta, también genera empleo, ahorra energía
+        y reduce la contaminación del agua y el aire. Cada persona puede hacer
+        una gran diferencia con pequeños hábitos diarios como separar correctamente
+        los residuos en casa o en el colegio.
+    </p>
+    <!-- Segundo párrafo informativo, como lo pide el taller -->
+
+    <!-- ==================== PRIMER SUBTÍTULO ==================== -->
+
+    <h2>🗑️ Tipos de Reciclaje</h2>
+    <!-- <h2> es un subtítulo secundario, va debajo del h1 en jerarquía -->
+
+    <p>
+        Existen diferentes tipos de reciclaje según el material que se procesa.
+        Conocerlos nos ayuda a separar correctamente los residuos:
+    </p>
+
+    <!-- LISTA DESORDENADA de tipos de reciclaje -->
+    <ul>
+        <!-- <ul> crea una lista con viñetas (desordenada) -->
+        <!-- Cada <li> es un elemento de la lista -->
+
+        <li><strong>Reciclaje de papel y cartón:</strong> Periódicos, cajas, cuadernos.</li>
+        <!-- <strong> pone el texto en negrita para destacarlo -->
+
+        <li><strong>Reciclaje de plástico:</strong> Botellas, bolsas, envases de alimentos.</li>
+
+        <li><strong>Reciclaje de vidrio:</strong> Botellas, frascos, ventanas rotas.</li>
+
+        <li><strong>Reciclaje de metales:</strong> Latas de aluminio, cobre, hierro.</li>
+
+        <li><strong>Reciclaje orgánico:</strong> Restos de comida convertidos en abono (compostaje).</li>
+
+    </ul>
+
+    <!-- ==================== SEGUNDO SUBTÍTULO ==================== -->
+
+    <h2>🌱 ¿Por qué es importante reciclar?</h2>
+    <!-- Segundo <h2>, cumple con el requisito de al menos 2 subtítulos -->
+
+    <!-- LISTA ORDENADA de razones para reciclar -->
+    <ol>
+        <!-- <ol> crea una lista numerada (ordenada) -->
+
+        <li>Reduce la cantidad de basura en botaderos y rellenos sanitarios.</li>
+        <li>Ahorra recursos naturales como agua, madera y minerales.</li>
+        <li>Disminuye la contaminación del aire, el agua y el suelo.</li>
+        <li>Genera empleos en la industria del reciclaje.</li>
+        <li>Ayuda a combatir el cambio climático reduciendo emisiones de CO₂.</li>
+
+    </ol>
+
+    <!-- ==================== TERCER SUBTÍTULO ==================== -->
+
+    <h3>📌 El método de las 3R</h3>
+    <!-- <h3> es un subtítulo de tercer nivel, va dentro de un tema del h2 -->
+
+    <p>
+        La regla de las <strong>3R</strong> es la base del reciclaje responsable:
+        <strong>Reducir</strong> el consumo de productos innecesarios,
+        <strong>Reutilizar</strong> los objetos antes de desecharlos, y
+        <strong>Reciclar</strong> los materiales que ya no podemos usar.
+    </p>
+
+    <!-- ==================== IMAGEN ==================== -->
+
+    <h2>🖼️ El reciclaje en imágenes</h2>
+
+    <img src="Video_imagen/Imagen_reciclaje.png" 
+         alt="Infografía sobre el impacto del reciclaje en el medio ambiente"
+         width="600">
+    <!-- src indica dónde está el archivo de la imagen -->
+    <!-- alt es la descripción de la imagen (obligatorio para accesibilidad) -->
+    <!-- width controla el ancho de la imagen en píxeles -->
+
+
+    <!-- ==================== VIDEO ==================== -->
+
+    <h2>🎬 Video: El impacto del reciclaje</h2>
+
+    <video width="600" controls>
+        <source src="Video_imagen/El_impacto_del_reciclaje.mp4" type="video/mp4">
+        <!-- source indica dónde está el video y qué tipo de archivo es -->
+        <!-- controls muestra los botones de play, pausa y volumen -->
+        Tu navegador no soporta la reproducción de video.
+        <!-- Este texto solo aparece si el navegador no puede reproducir el video -->
+    </video>
+
+
+    <!-- ==================== ENLACE EXTERNO ==================== -->
+
+    <h3>🔗 Aprende más sobre el reciclaje</h3>
+
+    <p>Visita el siguiente enlace para conocer más sobre cómo reciclar correctamente:</p>
+
+    <a href="https://www.greenpeace.org/colombia/actua/recicla/" target="_blank">
+        🌍 Greenpeace Colombia – Guía de Reciclaje
+    </a>
+    <!-- <a href="..."> crea un enlace (hipervínculo) -->
+    <!-- target="_blank" hace que el enlace se abra en una pestaña nueva -->
+
+    </div>
+    <!-- Cierre del div contenedor -->
+
+</body>
+<!-- Cierre del body -->
+
+</html>
+<!-- Cierre del html -->

@@ -1,0 +1,175 @@
+
+
+body {
+    /* "body" aplica estilos a toda la página */
+
+    background-color: #e8f5e9;
+    /* Color de fondo verde clarito, relacionado con el tema del reciclaje */
+
+    font-family: Georgia, serif;
+    /* Tipografía personalizada: Georgia es una fuente elegante y legible */
+
+    color: #2e2e2e;
+    /* Color del texto: casi negro, buen contraste con el fondo verde */
+
+    margin: 0;
+    /* Elimina el margen que los navegadores ponen por defecto */
+
+    padding: 20px;
+    /* Espacio interior de 20px para que el contenido no quede pegado al borde */
+}
+
+
+/* ---- CONTENEDOR PRINCIPAL (FLEXBOX) ---- */
+
+/* Usamos Flexbox para organizar el contenido en columna centrada */
+/* Esto cumple el desafío adicional del punto 2 */
+
+.contenedor {
+    /* Esta clase se aplica al <div> que envuelve todo en el HTML */
+
+    display: flex;
+    /* Activa Flexbox en este elemento */
+
+    flex-direction: column;
+    /* Organiza los elementos hijos de arriba hacia abajo */
+
+    align-items: center;
+    /* Centra horizontalmente todo el contenido */
+
+    max-width: 800px;
+    /* Ancho máximo del contenido: no se estira demasiado en pantallas grandes */
+
+    margin: 0 auto;
+    /* margin: 0 arriba/abajo, auto izquierda/derecha → centra el contenedor */
+}
+
+
+/* ---- ESTILOS DEL TÍTULO PRINCIPAL (h1) ---- */
+
+h1 {
+    color: #1b5e20;
+    /* Verde oscuro para el título principal */
+
+    font-size: 2em;
+    /* 2em = el doble del tamaño normal del texto */
+
+    text-align: center;
+    /* Centra el texto del título */
+
+    margin-bottom: 10px;
+    /* Espacio debajo del título antes del siguiente elemento */
+
+    border-bottom: 3px solid #4caf50;
+    /* Línea verde debajo del título como decoración */
+
+    padding-bottom: 10px;
+    /* Espacio entre el texto y la línea decorativa */
+}
+
+
+/* ---- ESTILOS DE LOS SUBTÍTULOS (h2) ---- */
+
+h2 {
+    color: #2e7d32;
+    /* Verde medio para los subtítulos secundarios */
+
+    font-size: 1.4em;
+    /* Un poco más pequeño que el h1 */
+
+    margin-top: 25px;
+    /* Espacio arriba para separarlo del contenido anterior */
+
+    margin-bottom: 8px;
+    /* Espacio abajo antes del párrafo */
+}
+
+
+/* ---- ESTILOS DE LOS SUBTÍTULOS MENORES (h3) ---- */
+
+h3 {
+    color: #388e3c;
+    /* Verde un poco más claro que el h2 */
+
+    font-size: 1.1em;
+    /* Ligeramente más grande que el texto normal */
+
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+
+/* ---- ESTILOS DE LOS PÁRRAFOS (p) ---- */
+
+p {
+    font-size: 1em;
+    /* Tamaño normal de texto */
+
+    line-height: 1.7;
+    /* Interlineado: espacio entre líneas para que sea fácil de leer */
+
+    margin-bottom: 15px;
+    /* Espacio debajo de cada párrafo */
+
+    text-align: justify;
+    /* Justifica el texto (alineado a ambos lados, como en un libro) */
+
+    width: 100%;
+    /* El párrafo ocupa todo el ancho disponible del contenedor */
+}
+
+
+/* ---- ESTILOS DE LAS LISTAS (ul y ol) ---- */
+
+ul, ol {
+    /* Este selector aplica a listas con viñetas (ul) y numeradas (ol) */
+
+    background-color: #c8e6c9;
+    /* Fondo verde más claro para destacar la lista */
+
+    padding: 15px 30px;
+    /* Espacio interior: 15px arriba/abajo, 30px izquierda/derecha */
+
+    border-radius: 8px;
+    /* Esquinas redondeadas */
+
+    margin-bottom: 15px;
+    /* Espacio debajo de la lista */
+
+    width: 90%;
+    /* Ocupa el 90% del ancho del contenedor */
+}
+
+li {
+    /* <li> es cada elemento de la lista */
+
+    margin-bottom: 8px;
+    /* Espacio entre cada elemento de la lista */
+
+    line-height: 1.5;
+    /* Interlineado para los elementos de lista */
+}
+
+
+/* ---- ESTILOS DEL ENLACE EXTERNO (a) ---- */
+
+a {
+    color: #1565c0;
+    /* Azul clásico para los enlaces */
+
+    font-weight: bold;
+    /* Texto en negrita para que resalte */
+
+    text-decoration: underline;
+    /* Subrayado, estilo tradicional de enlace */
+}
+
+a:hover {
+    /* :hover aplica estilos cuando el mouse pasa encima del enlace */
+
+    color: #0d47a1;
+    /* Azul más oscuro al pasar el mouse */
+
+    text-decoration: none;
+    /* Quita el subrayado al hacer hover */
+}
